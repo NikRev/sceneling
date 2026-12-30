@@ -1,0 +1,709 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://nikrev.github.io/sceneling/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/en-us/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/en-us/poster.jpg</video:thumbnail_loc>
+      <video:title>Inside SceneLing · For here or to go?</video:title>
+      <video:description>“For here or to go?” You ask about the window seat. It’s free, but a little noisy. Do you stay or take your drink with you? In SceneLing, your reply changes what happens next.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/en-us/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/en-gb/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/en-gb/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/en-gb/poster.jpg</video:thumbnail_loc>
+      <video:title>See how it works · Stay in or take away?</video:title>
+      <video:description>Your train has been cancelled. You need to arrive by three. Would you change at York or wait for the direct service? In SceneLing, you ask a question, listen to the answer and decide what to do next.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/en-gb/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/en-au/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/en-au/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/en-au/poster.jpg</video:thumbnail_loc>
+      <video:title>A look at SceneLing · Dine in or takeaway?</video:title>
+      <video:description>You’ve got five minutes before work. The barista offers a seat, but your bus is due. What would you say? Try one reply in SceneLing, listen to the answer and play it again with a different choice.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/en-au/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/en-ca/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/en-ca/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/en-ca/poster.jpg</video:thumbnail_loc>
+      <video:title>Inside SceneLing · Coffee here or to go?</video:title>
+      <video:description>Two meetings overlap. Can you move the call to eleven, or would this afternoon be better? With SceneLing, you can rehearse the question and listen to what your colleague says next.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/en-ca/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/ru.html</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/ru/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/ru/poster.jpg</video:thumbnail_loc>
+      <video:title>Как устроен SceneLing · Кофе здесь или с собой?</video:title>
+      <video:description>«For here or to go?» Кофе уже готовят, а до автобуса пять минут. Уточните, есть ли место у окна, или спросите, сколько ждать заказ с собой. В SceneLing от вашей реплики зависит продолжение разговора.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/ru/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/es-es/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/es-es/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/es-es/poster.jpg</video:thumbnail_loc>
+      <video:title>Así funciona SceneLing · ¿Para tomar aquí o para llevar?</video:title>
+      <video:description>¿Para tomar aquí o para llevar? Hay sitio junto a la ventana, pero hay ruido. En SceneLing, tú decides cómo sigue la conversación.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/es-es/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/es-mx/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/es-mx/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/es-mx/poster.jpg</video:thumbnail_loc>
+      <video:title>Conoce SceneLing · ¿Aquí o para llevar?</video:title>
+      <video:description>Ya viene tu autobús. ¿Te da tiempo de pedir algo para llevar? En SceneLing puedes preguntar cuánto tarda el café, escuchar la respuesta y decidir si te quedas o te vas.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/es-mx/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/fr-fr/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/fr-fr/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/fr-fr/poster.jpg</video:thumbnail_loc>
+      <video:title>Découvrir SceneLing · Sur place ou à emporter ?</video:title>
+      <video:description>Sur place ou à emporter ? Il reste une place près de la fenêtre, mais il y a du bruit. Dans SceneLing, vos réponses changent la suite de la conversation.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/fr-fr/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/fr-ca/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/fr-ca/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/fr-ca/poster.jpg</video:thumbnail_loc>
+      <video:title>Découvrir SceneLing · Pour ici ou pour emporter ?</video:title>
+      <video:description>Vous avez deux réunions à la même heure. Pouvez-vous proposer onze heures ou reporter l’appel à cet après-midi ? Dans SceneLing, vous choisissez une réplique et écoutez la réponse de votre collègue.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/fr-ca/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/pt-br/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/pt-br/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/pt-br/poster.jpg</video:thumbnail_loc>
+      <video:title>Conheça o SceneLing · Para tomar aqui ou para levar?</video:title>
+      <video:description>Vai tomar aqui ou levar? Há um lugar vago perto da janela, mas é um pouco barulhento. No SceneLing, sua resposta muda o rumo da conversa.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/pt-br/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/pt-pt/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/pt-pt/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/pt-pt/poster.jpg</video:thumbnail_loc>
+      <video:title>Como usar o SceneLing · É para ficar ou para levar?</video:title>
+      <video:description>O teu comboio foi cancelado. Preferes fazer transbordo ou esperar pelo próximo direto? No SceneLing podes perguntar a que horas chegas e decidir como continuar a conversa.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/pt-pt/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/de-de/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/de-de/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/de-de/poster.jpg</video:thumbnail_loc>
+      <video:title>So geht’s mit SceneLing · Hier trinken oder mitnehmen?</video:title>
+      <video:description>Hier trinken oder mitnehmen? Der Platz am Fenster ist frei, aber dort ist es laut. In SceneLing bestimmst du mit deiner Antwort, wie das Gespräch weitergeht.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/de-de/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/it/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/it/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/it/poster.jpg</video:thumbnail_loc>
+      <video:title>Come funziona SceneLing · Qui o da portare via?</video:title>
+      <video:description>Qui o da portare via? C’è posto vicino alla finestra, ma c’è un po’ di rumore. In SceneLing le tue risposte decidono come prosegue il dialogo.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/it/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/nl-nl/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/nl-nl/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/nl-nl/poster.jpg</video:thumbnail_loc>
+      <video:title>Zo werkt SceneLing · Hier drinken of meenemen?</video:title>
+      <video:description>Hier opdrinken of meenemen? Bij het raam is nog plaats, maar het is er rumoerig. In SceneLing bepaal jij hoe het gesprek verdergaat.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/nl-nl/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/sv/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/sv/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/sv/poster.jpg</video:thumbnail_loc>
+      <video:title>Så fungerar SceneLing · Här eller ta med?</video:title>
+      <video:description>Dricka här eller ta med? Det finns en plats vid fönstret, men där är det bullrigt. I SceneLing avgör dina svar hur samtalet fortsätter.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/sv/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/da/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/da/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/da/poster.jpg</video:thumbnail_loc>
+      <video:title>Sådan virker SceneLing · Drikke her eller tage med?</video:title>
+      <video:description>Skal kaffen drikkes her eller tages med? Der er plads ved vinduet, men der er lidt støj. I SceneLing afgør dine svar, hvordan samtalen fortsætter.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/da/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/fi/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/fi/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/fi/poster.jpg</video:thumbnail_loc>
+      <video:title>Näin SceneLing toimii · Täällä vai mukaan?</video:title>
+      <video:description>Juotko kahvin täällä vai otatko mukaan? Ikkunan vieressä on tilaa, mutta siellä on meluisaa. SceneLingissä vastauksesi vaikuttavat keskustelun kulkuun.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/fi/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/no/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/no/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/no/poster.jpg</video:thumbnail_loc>
+      <video:title>Slik fungerer SceneLing · Her eller ta med?</video:title>
+      <video:description>Drikke her eller ta med? Det er en ledig plass ved vinduet, men der er det litt støy. I SceneLing avgjør svarene dine hvordan samtalen fortsetter.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/no/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/pl/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/pl/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/pl/poster.jpg</video:thumbnail_loc>
+      <video:title>Jak działa SceneLing · Na miejscu czy na wynos?</video:title>
+      <video:description>Na miejscu czy na wynos? Przy oknie jest wolne miejsce, ale jest tam głośno. W SceneLing od Twojej odpowiedzi zależy dalszy ciąg rozmowy.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/pl/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/cs/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/cs/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/cs/poster.jpg</video:thumbnail_loc>
+      <video:title>Jak funguje SceneLing · Tady, nebo s sebou?</video:title>
+      <video:description>Tady, nebo s sebou? U okna je volno, ale je tam trochu hluk. V aplikaci SceneLing záleží další průběh rozhovoru na vaší odpovědi.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/cs/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/sk/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/sk/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/sk/poster.jpg</video:thumbnail_loc>
+      <video:title>Ako funguje SceneLing · Tu alebo so sebou?</video:title>
+      <video:description>Tu alebo so sebou? Pri okne je voľné miesto, ale je tam trochu hlučno. V aplikácii SceneLing závisí pokračovanie rozhovoru od vašej odpovede.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/sk/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/hu/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/hu/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/hu/poster.jpg</video:thumbnail_loc>
+      <video:title>Így működik a SceneLing · Helyben vagy elvitelre?</video:title>
+      <video:description>Helyben vagy elvitelre? Az ablaknál van szabad hely, de ott kicsit zajos. A SceneLingben a válaszodtól függ, hogyan folytatódik a beszélgetés.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/hu/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/ro/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/ro/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/ro/poster.jpg</video:thumbnail_loc>
+      <video:title>Cum funcționează SceneLing · Aici sau la pachet?</video:title>
+      <video:description>Aici sau la pachet? E un loc liber lângă fereastră, dar e puțin zgomot. În SceneLing, răspunsul tău schimbă cursul conversației.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/ro/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/uk/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/uk/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/uk/poster.jpg</video:thumbnail_loc>
+      <video:title>Як працює SceneLing · Кава тут чи із собою?</video:title>
+      <video:description>Тут чи із собою? Біля вікна є вільне місце, але там трохи шумно. У SceneLing від вашої відповіді залежить, як триватиме розмова.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/uk/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/hr/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/hr/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/hr/poster.jpg</video:thumbnail_loc>
+      <video:title>Kako radi SceneLing · Ovdje ili za van?</video:title>
+      <video:description>Ovdje ili za van? Uz prozor ima slobodno mjesto, ali ondje je malo bučno. U aplikaciji SceneLing tvoj odgovor određuje kako se razgovor nastavlja.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/hr/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/sl-si/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/sl-si/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/sl-si/poster.jpg</video:thumbnail_loc>
+      <video:title>Kako deluje SceneLing · Tukaj ali za s seboj?</video:title>
+      <video:description>Do odhoda avtobusa je le nekaj minut. Koliko časa boste čakali na kavo? V aplikaciji SceneLing postavite vprašanje v angleščini in se odločite, ali ostanete ali greste.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/sl-si/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/el/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/el/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/el/poster.jpg</video:thumbnail_loc>
+      <video:title>Πώς λειτουργεί το SceneLing · Εδώ ή στο χέρι;</video:title>
+      <video:description>Εδώ ή στο χέρι; Δίπλα στο παράθυρο υπάρχει θέση, αλλά έχει λίγο θόρυβο. Στο SceneLing η απάντησή σου αλλάζει τη συνέχεια της συζήτησης.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/el/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/tr/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/tr/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/tr/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing nasıl çalışır? · Burada mı, paket mi?</video:title>
+      <video:description>Burada mı, paket mi? Pencere kenarında yer var ama biraz gürültülü. SceneLing’de konuşmanın nasıl devam edeceğini yanıtın belirler.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/tr/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/ar-sa/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/ar-sa/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/ar-sa/poster.jpg</video:thumbnail_loc>
+      <video:title>كيف يعمل SceneLing؟ · القهوة هنا أم تأخذها معك؟</video:title>
+      <video:description>هنا أم سفري؟ هناك مكان شاغر قرب النافذة، لكن المكان صاخب بعض الشيء. في SceneLing يتغيّر مسار الحوار حسب ردّك.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/ar-sa/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/he/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/he/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/he/poster.jpg</video:thumbnail_loc>
+      <video:title>איך SceneLing עובד? · קפה כאן או לקחת?</video:title>
+      <video:description>לשתות כאן או לקחת? יש מקום פנוי ליד החלון, אבל קצת רועש שם. ב־SceneLing התשובה שלכם קובעת איך השיחה תימשך.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/he/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/hi/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/hi/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/hi/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing कैसे काम करता है · कॉफ़ी यहीं पिएँगे या साथ ले जाएँगे?</video:title>
+      <video:description>यहीं पिएँगे या साथ ले जाएँगे? खिड़की के पास जगह है, लेकिन वहाँ थोड़ा शोर है। SceneLing में आपके जवाब से तय होता है कि बात आगे कैसे बढ़ेगी।</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/hi/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/id/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/id/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/id/poster.jpg</video:thumbnail_loc>
+      <video:title>Cara kerja SceneLing · Minum di sini atau dibawa pulang?</video:title>
+      <video:description>Minum di sini atau dibawa pulang? Ada tempat di dekat jendela, tetapi agak bising. Di SceneLing, jawabanmu menentukan kelanjutan percakapan.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/id/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/ms/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/ms/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/ms/poster.jpg</video:thumbnail_loc>
+      <video:title>Cara SceneLing berfungsi · Minum di sini atau bawa pulang?</video:title>
+      <video:description>Minum di sini atau bungkus? Ada tempat kosong di tepi tingkap tetapi agak bising. Dalam SceneLing, jawapan anda menentukan bagaimana perbualan diteruskan.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/ms/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/th/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/th/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/th/poster.jpg</video:thumbnail_loc>
+      <video:title>วิธีใช้ SceneLing · ดื่มที่นี่ หรือกลับบ้าน</video:title>
+      <video:description>ดื่มที่นี่หรือรับกลับดีคะ มีที่ว่างริมหน้าต่าง แต่เสียงดังนิดหน่อย ใน SceneLing คำตอบของคุณจะเปลี่ยนทิศทางของบทสนทนา</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/th/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/vi/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/vi/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/vi/poster.jpg</video:thumbnail_loc>
+      <video:title>Cách dùng SceneLing · Dùng tại đây hay mang đi?</video:title>
+      <video:description>Uống tại đây hay mang đi? Vẫn còn chỗ bên cửa sổ nhưng hơi ồn. Trong SceneLing, câu trả lời của bạn quyết định diễn biến tiếp theo của cuộc trò chuyện.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/vi/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/ja/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/ja/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/ja/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLingの使い方 · 店内ですか？ お持ち帰りですか？</video:title>
+      <video:description>店内で飲みますか？ それともお持ち帰りですか？ 窓際の席は空いていますが、少しにぎやかです。SceneLingでは、あなたの返事によって会話の続きが変わります。</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/ja/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/ko/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/ko/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/ko/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing 사용법 · 매장에서 드세요? 포장이세요?</video:title>
+      <video:description>매장에서 드시나요, 가져가시나요? 창가에 자리가 있지만 조금 시끄러워요. SceneLing에서는 내가 고른 대답에 따라 대화가 달라집니다.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/ko/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/zh-hans/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/zh-hans/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/zh-hans/poster.jpg</video:thumbnail_loc>
+      <video:title>了解 SceneLing · 在店里喝 还是打包带走？</video:title>
+      <video:description>在店里喝，还是打包带走？窗边还有座位，只是有点吵。在 SceneLing，你的回答会改变接下来的对话。</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/zh-hans/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/zh-hant/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/zh-hant/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/zh-hant/poster.jpg</video:thumbnail_loc>
+      <video:title>認識 SceneLing · 咖啡要內用 還是外帶？</video:title>
+      <video:description>公車快到了，買杯咖啡還來得及嗎？先問店員要等多久，再決定要內用還是外帶。在 SceneLing，你選的回答會改變對話的走向。</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/zh-hant/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/ca/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/ca/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/ca/poster.jpg</video:thumbnail_loc>
+      <video:title>Com funciona SceneLing · Per prendre aquí o per emportar?</video:title>
+      <video:description>Per prendre aquí o per emportar? Hi ha lloc al costat de la finestra, però hi ha una mica de soroll. A SceneLing, la teva resposta canvia el curs de la conversa.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/ca/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/bn-bd/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/bn-bd/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/bn-bd/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing কীভাবে কাজ করে · এখানে খাবেন নাকি নিয়ে যাবেন?</video:title>
+      <video:description>এখানে খাবেন নাকি সঙ্গে নিয়ে যাবেন? জানালার পাশে জায়গা আছে, তবে একটু কোলাহলও আছে। SceneLing-এ আপনার উত্তরের ওপর নির্ভর করে কথোপকথন কীভাবে এগোবে।</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/bn-bd/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/ta-in/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/ta-in/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/ta-in/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing செயல்படும் விதம் · இங்கே குடிப்பீர்களா எடுத்துச் செல்வீர்களா?</video:title>
+      <video:description>இங்கேயே குடிக்கிறீர்களா அல்லது எடுத்துச் செல்கிறீர்களா? ஜன்னலோரம் இடம் இருக்கிறது, ஆனால் கொஞ்சம் சத்தமாக இருக்கும். SceneLing இல் உங்கள் பதிலைப் பொறுத்து உரையாடல் மாறும்.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/ta-in/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/mr-in/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/mr-in/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/mr-in/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing कसे काम करते · कॉफी इथे घ्याल की सोबत न्याल?</video:title>
+      <video:description>इथेच घेणार की सोबत नेणार? खिडकीजवळ जागा आहे, पण तिथे थोडा गोंगाट आहे. SceneLing मध्ये तुमच्या उत्तरानुसार संभाषण पुढे जाते.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/mr-in/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/gu-in/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/gu-in/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/gu-in/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing કેવી રીતે કામ કરે છે · કૉફી અહીં પીશો કે સાથે લઈ જશો?</video:title>
+      <video:description>બસ આવવાની છે. કૉફી તૈયાર થતાં કેટલો સમય લાગશે? SceneLing માં અંગ્રેજીમાં પૂછીને જવાબ સાંભળો. પછી ત્યાં બેસવું કે કૉફી સાથે લઈ જવી તે નક્કી કરો.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/gu-in/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/kn-in/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/kn-in/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/kn-in/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ · ಕಾಫಿ ಇಲ್ಲೇ ಬೇಕೇ ಅಥವಾ ಪಾರ್ಸೆಲ್ ಬೇಕೇ?</video:title>
+      <video:description>ಬಸ್ ಬರಲಿದೆ. ಕಾಫಿ ಸಿದ್ಧವಾಗಲು ಎಷ್ಟು ಸಮಯ ಬೇಕು? SceneLing ನಲ್ಲಿ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಪ್ರಶ್ನೆ ಕೇಳಿ, ಉತ್ತರ ಆಲಿಸಿ. ಅಲ್ಲೇ ಕುಡಿಯಬೇಕೇ ಅಥವಾ ತೆಗೆದುಕೊಂಡು ಹೋಗಬೇಕೇ ಎಂದು ನಿರ್ಧರಿಸಿ.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/kn-in/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/ml-in/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/ml-in/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/ml-in/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing എങ്ങനെ പ്രവർത്തിക്കുന്നു · കാപ്പി ഇവിടെ കുടിക്കണോ കൊണ്ടുപോകണോ?</video:title>
+      <video:description>ബസ് വരാറായി. കാപ്പി കിട്ടാൻ എത്ര നേരമെടുക്കും? SceneLing ഉപയോഗിച്ച് ഇംഗ്ലീഷിൽ ചോദിച്ച് മറുപടി കേൾക്കൂ. അവിടെ ഇരിക്കണോ കാപ്പി കൊണ്ടുപോകണോ എന്നു തീരുമാനിക്കൂ.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/ml-in/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/or-in/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/or-in/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/or-in/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing କିପରି କାମ କରେ · କଫି ଏଠି ପିଇବେ ନା ସାଙ୍ଗରେ ନେବେ?</video:title>
+      <video:description>ବସ୍ ଆସିବାକୁ ଆଉ ଅଳ୍ପ ସମୟ ଅଛି। କଫି ପାଇବାକୁ କେତେ ସମୟ ଲାଗିବ? SceneLing ରେ ଇଂରାଜୀରେ ପଚାରନ୍ତୁ ଓ ଉତ୍ତର ଶୁଣନ୍ତୁ। ଏଠି ପିଇବେ ନା ସାଙ୍ଗରେ ନେବେ ତାହା ବାଛନ୍ତୁ।</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/or-in/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/pa-in/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/pa-in/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/pa-in/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing ਕਿਵੇਂ ਕੰਮ ਕਰਦੀ ਹੈ · ਕੌਫੀ ਇੱਥੇ ਪੀਓਗੇ ਜਾਂ ਨਾਲ ਲੈ ਜਾਓਗੇ?</video:title>
+      <video:description>ਬੱਸ ਆਉਣ ਵਾਲੀ ਹੈ। ਕੌਫੀ ਬਣਨ ਵਿੱਚ ਕਿੰਨਾ ਸਮਾਂ ਲੱਗੇਗਾ? SceneLing ਵਿੱਚ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਸਵਾਲ ਪੁੱਛਣ ਦਾ ਅਭਿਆਸ ਕਰੋ। ਜਵਾਬ ਸੁਣ ਕੇ ਫ਼ੈਸਲਾ ਕਰੋ ਕਿ ਉੱਥੇ ਬੈਠਣਾ ਹੈ ਜਾਂ ਕੌਫੀ ਨਾਲ ਲੈ ਜਾਣੀ ਹੈ।</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/pa-in/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/te-in/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/te-in/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/te-in/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing ఎలా పనిచేస్తుంది · కాఫీ ఇక్కడే తాగుతారా లేదా తీసుకెళ్తారా?</video:title>
+      <video:description>బస్సు రాబోతోంది. కాఫీకి ఎంత సమయం పడుతుంది? SceneLing లో ఇంగ్లీష్‌లో అడిగి జవాబు వినండి. అక్కడే తాగాలో, వెంట తీసుకెళ్లాలో నిర్ణయించండి.</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/te-in/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/ur-pk/</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/watch/ur-pk/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://nikrev.github.io/sceneling/media/ur-pk/poster.jpg</video:thumbnail_loc>
+      <video:title>SceneLing کیسے کام کرتی ہے · کافی یہیں پئیں گے یا ساتھ لے جائیں گے؟</video:title>
+      <video:description>بس آنے والی ہے۔ کافی ملنے میں کتنی دیر لگے گی؟ SceneLing میں انگریزی میں سوال پوچھیں، جواب سنیں اور طے کریں کہ وہیں بیٹھنا ہے یا کافی ساتھ لے جانی ہے۔</video:description>
+      <video:content_loc>https://nikrev.github.io/sceneling/media/ur-pk/video.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://nikrev.github.io/sceneling/privacy-ru.html</loc>
+  </url>
+</urlset>
